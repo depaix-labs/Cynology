@@ -90,6 +90,9 @@ public extension CynologySources {
         case canine_fmri_praise_food_preference
         case anxious_dogs_structural_connectome
         case domestic_dog_positive_emotion_assessment
+        case awake_unrestrained_dog_fmri
+        case caudate_response_signal_source_temperament
+        case dog_expectation_contact_causality
 
         // MARK: - AggressionRisk
 
@@ -454,6 +457,8 @@ public extension CynologySources {
 
         // old: CynologyWelfareSource.pfaller_sadovsky_hurtado_parrado_cardillo_medina_friedman_conditioned_reinforcement_applied_animal_training
         case conditioned_reinforcement_training
+        case incentive_contrast_dogs
+        case frustration_behaviors_dogs
 
         // MARK: - Resilience
 
@@ -731,15 +736,15 @@ public extension CynologySources {
                 return CynologySources.entry(
                     title: "Reliability and Validity of a Dog Personality and Unwanted Behavior Survey",
                     location: CynologySources.doi_location(
-                        "10.3390/ani11123423"
+                        "10.3390/ani11051234"
                     ),
                     authors: CynologySources.authors(
-                        "Milla Salonen, Sini Mikkola, Emma Hakanen, Sini Sulkama, Jenni Puurunen, Hannes Lohi"
+                        "Milla Salonen, Salla Mikkola, Emma Hakanen, Sini Sulkama, Jenni Puurunen, Hannes Lohi"
                     ),
                     date: CynologySources.published(
-                        "2021-12-01"
+                        "2021-04-24"
                     ),
-                    doi: "10.3390/ani11123423",
+                    doi: "10.3390/ani11051234",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -1199,7 +1204,7 @@ public extension CynologySources {
                         "10.1016/j.applanim.2025.106868"
                     ),
                     authors: CynologySources.authors(
-                        "Natalia Treder-Rochna, Elżbieta Chruściel, M. A. Gajewska"
+                        "Natalia Treder-Rochna, Elżbieta Chruściel, Magdalena Anita Gajewska, Alicja Dziadosz-Brzezińska, Lucyna Januszewska, Magdalena Żadkowska"
                     ),
                     date: CynologySources.published(
                         "2026"
@@ -1254,6 +1259,145 @@ public extension CynologySources {
                     doi: "10.1093/scan/nsw102",
                     kind: .article,
                     channel: .peer_reviewed,
+                    tags: facets
+                )
+
+            case .awake_unrestrained_dog_fmri:
+                return CynologySources.entry(
+                    title: "Functional MRI in Awake Unrestrained Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1371/journal.pone.0038027"
+                    ),
+                    authors: CynologySources.authors(
+                        "Gregory S. Berns, Andrew M. Brooks, Mark Spivak"
+                    ),
+                    date: CynologySources.published(
+                        "2012-05-11"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "PLoS ONE",
+                        volume: "7",
+                        issue: "5",
+                        pages: "e38027"
+                    ),
+                    doi: "10.1371/journal.pone.0038027",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "First fMRI of awake, unrestrained dogs: the ventral caudate responded to a hand signal that predicted food compared with one that predicted no food."
+                    ),
+                    tags: facets
+                )
+
+            case .caudate_response_signal_source_temperament:
+                return CynologySources.entry(
+                    title: "One Pair of Hands Is Not Like Another: Caudate BOLD Response in Dogs Depends on Signal Source and Canine Temperament",
+                    location: CynologySources.doi_location(
+                        "10.7717/peerj.596"
+                    ),
+                    authors: CynologySources.authors(
+                        "Peter F. Cook, Mark Spivak, Gregory S. Berns"
+                    ),
+                    date: CynologySources.published(
+                        "2014-09-30"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "PeerJ",
+                        volume: "2",
+                        pages: "e596"
+                    ),
+                    doi: "10.7717/peerj.596",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Thirteen dogs showed higher ventral caudate activation to reward than to no-reward hand signals; the difference by signal source (handler, stranger, screen) interacted with C-BARQ aggressivity."
+                    ),
+                    tags: facets
+                )
+
+            case .dog_expectation_contact_causality:
+                return CynologySources.entry(
+                    title: "Dogs' Looking Times and Pupil Dilation Response Reveal Expectations about Contact Causality",
+                    location: CynologySources.doi_location(
+                        "10.1098/rsbl.2021.0465"
+                    ),
+                    authors: CynologySources.authors(
+                        "Christoph J. Völter, Ludwig Huber"
+                    ),
+                    date: CynologySources.published(
+                        "2021-12"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Biology Letters",
+                        volume: "17",
+                        issue: "12",
+                        pages: "20210465"
+                    ),
+                    doi: "10.1098/rsbl.2021.0465",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "A violation-of-expectation study with eye tracking and pupillometry: dogs' pupils were larger and they looked longer after launching events without contact than with contact."
+                    ),
+                    notes: [
+                        .note(
+                            "Shows that surprise in dogs can be measured without asking the dog: looking time and pupil dilation."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .incentive_contrast_dogs:
+                return CynologySources.entry(
+                    title: "Incentive Contrast in Domestic Dogs (Canis familiaris)",
+                    location: CynologySources.doi_location(
+                        "10.1037/a0013340"
+                    ),
+                    authors: CynologySources.authors(
+                        "Mariana Bentosela, Adriana Jakovcevic, Angel M. Elgier, Alba E. Mustaca, Mauricio R. Papini"
+                    ),
+                    date: CynologySources.published(
+                        "2009-05"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Comparative Psychology",
+                        volume: "123",
+                        issue: "2",
+                        pages: "125-130"
+                    ),
+                    doi: "10.1037/a0013340",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Dogs downshifted from liver to pellets rejected food more often, gazed at the experimenter less than dogs always given pellets, and moved away and lay down: successive negative contrast."
+                    ),
+                    tags: facets
+                )
+
+            case .frustration_behaviors_dogs:
+                return CynologySources.entry(
+                    title: "Frustration Behaviors in Domestic Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1080/10888705.2013.740974"
+                    ),
+                    authors: CynologySources.authors(
+                        "Adriana Jakovcevic, Angel M. Elgier, Alba E. Mustaca, Mariana Bentosela"
+                    ),
+                    date: CynologySources.published(
+                        "2013-01"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Journal of Applied Animal Welfare Science",
+                        volume: "16",
+                        issue: "1",
+                        pages: "19-34"
+                    ),
+                    doi: "10.1080/10888705.2013.740974",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "When a reinforced gaze response toward a person was put on extinction, dogs showed more withdrawal, side orientation, lying down, ambulation, sniffing and vocalisation: extinction is an aversive frustration state, not only a drop in responding."
+                    ),
                     tags: facets
                 )
 
@@ -1328,7 +1472,7 @@ public extension CynologySources {
                         "10.1177/0886260506294241"
                     ),
                     authors: CynologySources.authors(
-                        "Jaclyn E. Barnes, Barbara W. Boat, Frank W. Putnam"
+                        "Jaclyn E. Barnes, Barbara W. Boat, Frank W. Putnam, Harold F. Dates, Andrew R. Mahlman"
                     ),
                     date: CynologySources.published(
                         "2006"
@@ -1711,7 +1855,7 @@ public extension CynologySources {
                         "10.1371/journal.pone.0265662"
                     ),
                     authors: CynologySources.authors(
-                        "Andrew Knight"
+                        "Andrew Knight, Eason Huang, Nicholas Rai, Hazel Brown"
                     ),
                     date: CynologySources.published(
                         "2022-04-13"
@@ -3303,7 +3447,7 @@ public extension CynologySources {
                         "10.1348/000709905X37299"
                     ),
                     authors: CynologySources.authors(
-                        "Sarah Forrest, Emma Jepson"
+                        "Emma Jepson, Sarah Forrest"
                     ),
                     date: CynologySources.published(
                         "2006"
@@ -3980,7 +4124,7 @@ public extension CynologySources {
                         "10.1073/pnas.1214605109"
                     ),
                     authors: CynologySources.authors(
-                        "Edita Navratilova, Jennifer Yanhua Xie, Alec Okun, Chao Qu, N. Eyde, T. King, Frank Porreca"
+                        "Edita Navratilova, Jennifer Y. Xie, Alec Okun, Chaoling Qu, Nathan Eyde, Shuang Ci, Michael H. Ossipov, Tamara King, Howard L. Fields, Frank Porreca"
                     ),
                     date: CynologySources.published(
                         "2012-12-11"
@@ -4067,15 +4211,15 @@ public extension CynologySources {
                 return CynologySources.entry(
                     title: "The Effects of Handling Before and After Weaning on the Resistance of Albino Rats to Later Deprivation",
                     location: CynologySources.doi_location(
-                        "10.1037/h0055722"
+                        "10.1037/h0083730"
                     ),
                     authors: CynologySources.authors(
-                        "Seymour Levine, Lawrence S. Otis"
+                        "Seymour Levine, Leon S. Otis"
                     ),
                     date: CynologySources.published(
                         "1958"
                     ),
-                    doi: "10.1037/h0055722",
+                    doi: "10.1037/h0083730",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -4778,7 +4922,7 @@ public extension CynologySources {
                         "10.3389/fvets.2019.00152"
                     ),
                     authors: CynologySources.authors(
-                        "Kevin J. McPeake, Jonathan J. Cooper, Hannah S. Wright, Daniel S. Mills"
+                        "Kevin J. McPeake, Lisa M. Collins, Helen Zulch, Daniel S. Mills"
                     ),
                     date: CynologySources.published(
                         "2019"
@@ -4796,7 +4940,7 @@ public extension CynologySources {
                         "10.3390/ani11123346"
                     ),
                     authors: CynologySources.authors(
-                        "Kevin J. McPeake, Helen Zulch, Lisa M. Collins, Daniel S. Mills"
+                        "Kevin J. McPeake, Lisa M. Collins, Helen Zulch, Daniel S. Mills"
                     ),
                     date: CynologySources.published(
                         "2021"
@@ -5190,7 +5334,7 @@ public extension CynologySources {
                         "10.3390/ani11082463"
                     ),
                     authors: CynologySources.authors(
-                        "Aleksandra Kokocińska-Kusiak, Marta Woszczyło, Małgorzata Matulaniec, Krzysztof Burnat, Tadeusz Jezierski, Agnieszka Ludwiczak, Mateusz Dzięcioł"
+                        "Agata Kokocińska-Kusiak, Martyna Woszczyło, Mikołaj Zybała, Julia Maciocha, Katarzyna Barłowska, Michał Dzięcioł"
                     ),
                     date: CynologySources.published(
                         "2021-08-21"
@@ -5334,8 +5478,47 @@ public extension CynologySources {
                     .welfare
                 )
 
+            case .canine_fmri_praise_food_preference:
+                return .cynology(
+                    .affective_state,
+                    .physiology,
+                    .assessment,
+                    .welfare,
+                    .canine_behavior,
+                    .prediction_error
+                )
+
+            case .awake_unrestrained_dog_fmri,
+                 .caudate_response_signal_source_temperament:
+                return .cynology(
+                    .physiology,
+                    .canine_behavior,
+                    .reinforcement,
+                    .temperament,
+                    .prediction_error
+                )
+
+            case .dog_expectation_contact_causality:
+                return .cynology(
+                    .canine_behavior,
+                    .assessment,
+                    .physiology,
+                    .prediction_error
+                )
+
+            case .incentive_contrast_dogs,
+                 .frustration_behaviors_dogs,
+                 .frustrative_nonreward,
+                 .reinforcement_omission_extinction_dogs:
+                return .cynology(
+                    .frustration_tolerance,
+                    .reinforcement,
+                    .extinction,
+                    .affective_state,
+                    .prediction_error
+                )
+
             case .dog_multimodal_fmri_learning,
-                 .canine_fmri_praise_food_preference,
                  .anxious_dogs_structural_connectome,
                  .domestic_dog_positive_emotion_assessment:
                 return .cynology(
@@ -5668,11 +5851,9 @@ public extension CynologySources {
                 )
 
             case .schedules_of_reinforcement,
-                 .frustrative_nonreward,
                  .learned_industriousness,
                  .persistence_behavior_chain_working_dogs,
                  .partial_reinforcement_omission_effects,
-                 .reinforcement_omission_extinction_dogs,
                  .frustration_search_rescue_canines,
                  .conditioned_reinforcement_training:
                 return .cynology(

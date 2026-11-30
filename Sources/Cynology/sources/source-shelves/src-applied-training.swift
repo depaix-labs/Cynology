@@ -76,6 +76,9 @@ public extension CynologySources {
 
         // old: CynologyTrainingSource.shnookal_tepper_howell_bennett_counterconditioning_systematic_review
         case counterconditioning_interventions_review
+        case systematic_desensitization_separation
+        case therapy_dogs_cbt_processes
+        case canine_assisted_therapy_students_meta
         case problem_solving_games_fear_strangers
 
         // old: CynologyTrainingSource.dinwoodie_zottola_dodman_professionals_behavior_modification_medication_aggression
@@ -256,7 +259,7 @@ public extension CynologySources {
                         "10.1371/journal.pone.0225023"
                     ),
                     authors: CynologySources.authors(
-                        "Ana Catarina Vieira de Castro, I. Anna S. Olsson"
+                        "Ana Catarina Vieira de Castro, Danielle Fuchs, Gabriela Munhoz Morello, Stefania Pastur, Liliana de Sousa, I. Anna S. Olsson"
                     ),
                     date: CynologySources.published(
                         "2020-12-16"
@@ -472,7 +475,7 @@ public extension CynologySources {
                         "10.1080/08927936.2026.2667006"
                     ),
                     authors: CynologySources.authors(
-                        "Lindsay Palmer, Daniel N. Albohn, Jes L. Matsick, Clive D. L. Wynne"
+                        "Lindsay Palmer, Daniel N. Albohn, Clive D. L. Wynne, Reginald B. Adams, Anamarie C. Johnson, Janet Cutler, Jude T. Sullivan, Jes L. Matsick"
                     ),
                     date: CynologySources.published(
                         "2026-05"
@@ -650,6 +653,96 @@ public extension CynologySources {
                     tags: facets
                 )
 
+            case .systematic_desensitization_separation:
+                return CynologySources.entry(
+                    title: "The Efficacy of Systematic Desensitization for Treating the Separation-Related Problem Behaviour of Domestic Dogs",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.applanim.2010.11.001"
+                    ),
+                    authors: CynologySources.authors(
+                        "Rynae Butler, Rebecca J. Sargisson, Douglas Elliffe"
+                    ),
+                    date: CynologySources.published(
+                        "2011-01"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Applied Animal Behaviour Science",
+                        volume: "129",
+                        issue: "2-4",
+                        pages: "136-145"
+                    ),
+                    doi: "10.1016/j.applanim.2010.11.001",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    notes: [
+                        .note(
+                            "Not read yet: check the outcome before citing it."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .therapy_dogs_cbt_processes:
+                return CynologySources.entry(
+                    title: "Are Therapy Dogs Like Xanax? Does Animal-Assisted Therapy Impact Processes Relevant to Cognitive Behavioral Psychotherapy?",
+                    location: CynologySources.doi_location(
+                        "10.2752/175303714X14023922797959"
+                    ),
+                    authors: CynologySources.authors(
+                        "Melissa G. Hunt, Rachel R. Chizkov"
+                    ),
+                    date: CynologySources.published(
+                        "2014-09"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Anthrozoös",
+                        volume: "27",
+                        issue: "3",
+                        pages: "457-469"
+                    ),
+                    doi: "10.2752/175303714X14023922797959",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    notes: [
+                        .note(
+                            "Not read yet (the publisher blocks scripts). Secondary summaries describe trauma writing with or without a dog present, the dog lowering acute distress without impeding processing; verify in the paper before citing."
+                        ),
+                        .note(
+                            "Relevant to whether a dog acts as a safety signal that blunts expectancy violation."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .canine_assisted_therapy_students_meta:
+                return CynologySources.entry(
+                    title: "Canine-Assisted Therapy in Reducing Stress and Anxiety Levels of University Students: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+                    location: CynologySources.doi_location(
+                        "10.1186/s12906-025-04955-2"
+                    ),
+                    authors: CynologySources.authors(
+                        "Shu Qing Sim, Zhiwei Liu, Zishuo Wu, Sian Wang, Claudia Nisa"
+                    ),
+                    date: CynologySources.published(
+                        "2025-08-12"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "BMC Complementary Medicine and Therapies",
+                        volume: "25",
+                        issue: "1",
+                        pages: "303"
+                    ),
+                    doi: "10.1186/s12906-025-04955-2",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    notes: [
+                        .note(
+                            "Preprint: Research Square, 10.21203/rs.3.rs-4568343/v1 (2024)."
+                        )
+                    ],
+                    tags: facets
+                )
+
             case .counterconditioning_interventions_review:
                 return CynologySources.entry(
                     title: "Counterconditioning-Based Interventions for Companion Dog Behavioural Modification: A Systematic Review",
@@ -750,8 +843,9 @@ public extension CynologySources {
             case .training_dogs_a_manual:
                 return CynologySources.entry(
                     title: "Training Dogs: A Manual",
+                    // dead link (404, checked 2026-11-19): https://www.dogwise.com/training-dogs-a-manual-reprint/
                     location: CynologySources.web_location(
-                        "https://www.dogwise.com/training-dogs-a-manual-reprint/"
+                        "https://web.archive.org/web/20260813034312/https://www.dogwise.com/training-dogs-a-manual-reprint/"
                     ),
                     authors: CynologySources.authors(
                         "Konrad Most"
@@ -829,15 +923,15 @@ public extension CynologySources {
                 return CynologySources.entry(
                     title: "Behaviour and Experiences of Dogs During the First Year of Life Predict the Outcome in a Later Temperament Test",
                     location: CynologySources.doi_location(
-                        "10.1016/j.applanim.2014.12.006"
+                        "10.1016/j.applanim.2014.03.006"
                     ),
                     authors: CynologySources.authors(
-                        "Pernilla Foyer, Anna C. Bjällerhag, Erik Wilsson, Per Jensen"
+                        "Pernilla Foyer, Nathalie Bjällerhag, Erik Wilsson, Per Jensen"
                     ),
                     date: CynologySources.published(
-                        "2016"
+                        "2014-06"
                     ),
-                    doi: "10.1016/j.applanim.2014.12.006",
+                    doi: "10.1016/j.applanim.2014.03.006",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -863,17 +957,17 @@ public extension CynologySources {
 
             case .shortened_cbarq_validation:
                 return CynologySources.entry(
-                    title: "Validation and Application of a Shortened Canine Behavioral Assessment and Research Questionnaire (C-BARQ) to Detect Behavioral Traits in Companion Dogs",
+                    title: "Validation of the Shortened Version of the Canine Behavioral Assessment and Research Questionnaire (C-BARQ) Using Participants from the Dog Aging Project",
                     location: CynologySources.doi_location(
-                        "10.1371/journal.pone.0239025"
+                        "10.1371/journal.pone.0299973"
                     ),
                     authors: CynologySources.authors(
-                        "Amy M. Wilkins, Jeremy B. Evans, Robert M. Park, Anne L. Fitzpatrick, Kate E. Creevy, Audrey Ruple"
+                        "Vanessa Wilkins, Jeremy Evans, Christina Park, Annette L. Fitzpatrick, Kate E. Creevy, Audrey Ruple"
                     ),
                     date: CynologySources.published(
-                        "2020-09-14"
+                        "2024-04-11"
                     ),
-                    doi: "10.1371/journal.pone.0239025",
+                    doi: "10.1371/journal.pone.0299973",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -881,17 +975,17 @@ public extension CynologySources {
 
             case .modified_cbarq_working_dogs:
                 return CynologySources.entry(
-                    title: "A Modified C-BARQ as a Tool for Evaluating Working Dogs",
+                    title: "Development of a Modified C-BARQ for Evaluating Behavior in Working Dogs",
                     location: CynologySources.doi_location(
-                        "10.3389/fvets.2018.00241"
+                        "10.3389/fvets.2024.1371630"
                     ),
                     authors: CynologySources.authors(
-                        "Evan Hare, Jennifer Essler, Cynthia M. Otto, Marcia Ebbecke, James A. Serpell"
+                        "Elizabeth Hare, Jennifer Lynn Essler, Cynthia M. Otto, Dana Ebbecke, James A. Serpell"
                     ),
                     date: CynologySources.published(
-                        "2018-10-04"
+                        "2024-06-28"
                     ),
-                    doi: "10.3389/fvets.2018.00241",
+                    doi: "10.3389/fvets.2024.1371630",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -899,17 +993,17 @@ public extension CynologySources {
 
             case .temporal_consistency_guide_dog_puppies:
                 return CynologySources.entry(
-                    title: "Temporal Consistency of Behavioral Responses in a Standardized Behavior Test for Potential Guide Dog Puppies",
+                    title: "Temporal Consistency of Behavior Trait Measurements in Guide Dogs",
                     location: CynologySources.doi_location(
-                        "10.3389/fvets.2022.887665"
+                        "10.3389/fvets.2025.1549360"
                     ),
                     authors: CynologySources.authors(
-                        "Eva F. Hilby, Annette K. Rendahl, Jeanne Russenberger, Megan B. Zimmermann, James R. Mickelson, Molly E. McCue"
+                        "Emma K. Hilby, Aaron Rendahl, Jane Russenberger, Madeline Zimmermann, James R. Mickelson, Molly E. McCue"
                     ),
                     date: CynologySources.published(
-                        "2022-06-09"
+                        "2025-07-04"
                     ),
-                    doi: "10.3389/fvets.2022.887665",
+                    doi: "10.3389/fvets.2025.1549360",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -1029,7 +1123,7 @@ public extension CynologySources {
                         "10.1016/j.applanim.2026.107098"
                     ),
                     authors: CynologySources.authors(
-                        "Lane I. Montgomery, Courtney Collins-Pisano, Jordan G. Smith, Sarah Krichbaum"
+                        "Lane I. Montgomery, Courtney Collins-Pisano, Jordan G. Smith, Kristen Busby, Jeffrey S. Katz, Sarah Krichbaum"
                     ),
                     date: CynologySources.published(
                         "2026"
@@ -1188,17 +1282,17 @@ public extension CynologySources {
 
             case .odor_detection_training_schedules:
                 return CynologySources.entry(
-                    title: "A Comparison of Training Schedules for Odor Detection Dogs",
+                    title: "Impact of Variations in Training Schedules on Dogs' Acquisition and Retention of an Odor Detection Task",
                     location: CynologySources.doi_location(
-                        "10.3390/ani12020144"
+                        "10.1016/j.applanim.2024.106474"
                     ),
                     authors: CynologySources.authors(
-                        "Cynthia A. Smith, Sarah Krichbaum, Belinda Rogers, Larry Paul Waggoner, Jeffrey S. Katz, Lucia Lazarowski"
+                        "Jordan G. Smith, Sarah Krichbaum, Bart Rogers, Paul Waggoner, Jeffrey S. Katz, Lucia Lazarowski"
                     ),
                     date: CynologySources.published(
-                        "2022-01-08"
+                        "2025-01"
                     ),
-                    doi: "10.3390/ani12020144",
+                    doi: "10.1016/j.applanim.2024.106474",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -1206,17 +1300,17 @@ public extension CynologySources {
 
             case .cheetah_scat_detection_accuracy:
                 return CynologySources.entry(
-                    title: "Use of Differential Reinforcement and Extinction to Increase Detection Accuracy of Cheetah Scat Detection Dogs",
+                    title: "Using Differential Reinforcement and Extinction to Increase Specificity in Cheetah Scat Detection Dogs",
                     location: CynologySources.doi_location(
-                        "10.1002/jeab.850"
+                        "10.1007/s10071-025-01947-0"
                     ),
                     authors: CynologySources.authors(
-                        "Lindsay Fratt, Jamie Hamre, Jevidah Burak, Jessica Mutoro, Julia Nootbaar, Cailyn Wykstra"
+                        "Kayla Fratt, Rachel Hamre, Mary Burak, Noreen Mutoro, Heather Nootbaar, Mary Wykstra"
                     ),
                     date: CynologySources.published(
-                        "2023-06-27"
+                        "2025-04-01"
                     ),
-                    doi: "10.1002/jeab.850",
+                    doi: "10.1007/s10071-025-01947-0",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -1243,8 +1337,9 @@ public extension CynologySources {
             case .der_schutzhund:
                 return CynologySources.entry(
                     title: "Der Schutzhund: The Protection Dog",
+                    // dead link (404, checked 2026-11-19): https://www.dogwise.com/der-schutzhund-the-protection-dog/
                     location: CynologySources.web_location(
-                        "https://www.dogwise.com/der-schutzhund-the-protection-dog/"
+                        "https://web.archive.org/web/20260715215531/https://www.dogwise.com/der-schutzhund-the-protection-dog/"
                     ),
                     authors: CynologySources.authors(
                         "Helmut Raiser"
@@ -1265,8 +1360,9 @@ public extension CynologySources {
             case .k9_personal_protection:
                 return CynologySources.entry(
                     title: "K9 Personal Protection: A Manual for Training Reliable Protection Dogs",
+                    // dead link (404, checked 2026-11-19): https://www.dogwise.com/k9-personal-protection-a-manual-for-training-reliable-protection-dogs/
                     location: CynologySources.web_location(
-                        "https://www.dogwise.com/k9-personal-protection-a-manual-for-training-reliable-protection-dogs/"
+                        "https://openlibrary.org/works/OL8817696W"
                     ),
                     authors: CynologySources.authors(
                         "Resi Gerritsen, Ruud Haak"
@@ -1328,6 +1424,30 @@ public extension CynologySources {
 
         private var facets: ReferenceTagSet {
             switch self {
+            case .systematic_desensitization_separation:
+                return .cynology(
+                    .behavior_modification,
+                    .separation_distress,
+                    .anxiety,
+                    .clinical_behavior
+                )
+
+            case .therapy_dogs_cbt_processes:
+                return .cynology(
+                    .clinical_behavior,
+                    .anxiety,
+                    .stress,
+                    .human_dog_relationship,
+                    .prediction_error
+                )
+
+            case .canine_assisted_therapy_students_meta:
+                return .cynology(
+                    .stress,
+                    .anxiety,
+                    .human_dog_relationship
+                )
+
             case .adaptation_and_learning,
                  .etiology_and_assessment,
                  .procedures_and_protocols,

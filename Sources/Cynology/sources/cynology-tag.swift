@@ -18,6 +18,7 @@ public enum CynologyTag: String, Sendable, Codable, Hashable, CaseIterable, Refe
     case automatic_reinforcement
     case stereotypy
     case context_renewal
+    case prediction_error
     case engagement
 
     case affective_state
@@ -77,6 +78,9 @@ public enum CynologyTag: String, Sendable, Codable, Hashable, CaseIterable, Refe
 
         case .context_renewal:
             return "Context renewal"
+
+        case .prediction_error:
+            return "Prediction error"
 
         case .affective_state:
             return "Affective state"

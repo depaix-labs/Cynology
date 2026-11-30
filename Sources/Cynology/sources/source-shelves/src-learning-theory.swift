@@ -191,6 +191,32 @@ public extension CynologySources {
 
         case context_behavioral_processes_extinction
 
+        // MARK: - PredictionErrorAndExpectancyViolation
+
+        case attention_variations_pavlovian_learning
+        case neural_substrate_prediction_reward
+        case optimizing_inhibitory_learning_exposure
+        case maximizing_exposure_inhibitory_learning
+        case inhibitory_retrieval_optex_nexus
+        case expectancy_violation_extinction_learning
+        case safety_behaviours_preserve_threat_beliefs
+        case avoidance_extinction_response_prevention
+        case dopamine_prediction_error_psychotherapy
+        case expectancy_violation_ptsd_exposure
+        case prediction_error_exposure_social_anxiety_protocol
+
+        // MARK: - MemoryReconsolidation
+
+        case fear_memory_reconsolidation_amygdala
+        case extinction_reconsolidation_boundaries
+        case reconsolidation_update_return_of_fear
+        case prediction_error_reconsolidation_amnesia
+        case reconsolidation_prediction_error_review
+        case reconsolidation_neural_to_clinical
+        case reconsolidation_boundary_failure
+        case reconsolidation_arousal_psychotherapy
+        case reconsolidation_understood_misunderstood
+
         // MARK: - AdditionalDogBooks
 
         // old: CynologyLearningSource.bouton_learning_and_behavior_contemporary_synthesis
@@ -274,7 +300,7 @@ public extension CynologySources {
                 return CynologySources.entry(
                     title: "Appetitive—Aversive Interactions and Inhibitory Processes",
                     location: CynologySources.doi_location(
-                        "10.4324/9781315802435-8"
+                        "10.4324/9781315802435"
                     ),
                     authors: CynologySources.authors(
                         "Anthony Dickinson, Michael F. Dearing"
@@ -282,9 +308,14 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "1979"
                     ),
-                    doi: "10.4324/9781315802435-8",
+                    doi: "10.4324/9781315802435",
                     kind: .book_chapter,
                     channel: .peer_reviewed,
+                    notes: [
+                        .note(
+                            "Chapter in Mechanisms of Learning and Motivation (Dickinson & Boakes, Eds., 1979). No chapter-level DOI exists; the DOI points to the 2014 reissue of the whole book."
+                        )
+                    ],
                     tags: facets
                 )
 
@@ -639,13 +670,13 @@ public extension CynologySources {
                 return CynologySources.entry(
                     title: "Matching Theory in Natural Human Environments",
                     location: CynologySources.doi_location(
-                        "10.1901/jeab.1988.49-121"
+                        "10.1007/BF03392462"
                     ),
                     authors: CynologySources.authors(
                         "J. J. McDowell"
                     ),
                     date: CynologySources.published("1988"),
-                    doi: "10.1901/jeab.1988.49-121",
+                    doi: "10.1007/BF03392462",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -1600,7 +1631,7 @@ public extension CynologySources {
                         "10.1037/bar0000282"
                     ),
                     authors: CynologySources.authors(
-                        "Samantha L. Breeman, Jason C. Vladescu, Tina M. Sidener, Ruth DeBar"
+                        "Samantha L. Breeman, Jason C. Vladescu, Tina M. Sidener, Ruth M. DeBar, Danielle L. Gureghian"
                     ),
                     date: CynologySources.published("2024"),
                     doi: "10.1037/bar0000282",
@@ -1702,6 +1733,571 @@ public extension CynologySources {
                     tags: facets
                 )
 
+            case .attention_variations_pavlovian_learning:
+                return CynologySources.entry(
+                    title: "A Model for Pavlovian Learning: Variations in the Effectiveness of Conditioned but Not of Unconditioned Stimuli",
+                    location: CynologySources.doi_location(
+                        "10.1037/0033-295X.87.6.532"
+                    ),
+                    authors: CynologySources.authors(
+                        "John M. Pearce, Geoffrey Hall"
+                    ),
+                    date: CynologySources.published(
+                        "1980"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Psychological Review",
+                        volume: "87",
+                        issue: "6",
+                        pages: "532-552"
+                    ),
+                    doi: "10.1037/0033-295X.87.6.532",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Proposes that the associability of a conditioned stimulus depends on how surprising its consequences have been: cues followed by unpredicted outcomes keep attention and learn fast, cues whose outcome is fully predicted lose it."
+                    ),
+                    tags: facets
+                )
+
+            case .neural_substrate_prediction_reward:
+                return CynologySources.entry(
+                    title: "A Neural Substrate of Prediction and Reward",
+                    location: CynologySources.doi_location(
+                        "10.1126/science.275.5306.1593"
+                    ),
+                    authors: CynologySources.authors(
+                        "Wolfram Schultz, Peter Dayan, P. Read Montague"
+                    ),
+                    date: CynologySources.published(
+                        "1997-03-14"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Science",
+                        volume: "275",
+                        issue: "5306",
+                        pages: "1593-1599"
+                    ),
+                    doi: "10.1126/science.275.5306.1593",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Links the phasic activity of midbrain dopamine neurons in primates to the reward prediction error of temporal-difference learning: activity rises after unpredicted reward, transfers to the predicting cue, and dips when a predicted reward is omitted."
+                    ),
+                    tags: facets
+                )
+
+            case .optimizing_inhibitory_learning_exposure:
+                return CynologySources.entry(
+                    title: "Optimizing Inhibitory Learning during Exposure Therapy",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.brat.2007.10.003"
+                    ),
+                    authors: CynologySources.authors(
+                        "Michelle G. Craske, Katharina Kircanski, Moriel Zelikowsky, Jayson Mystkowski, Najwa Chowdhury, Aaron Baker"
+                    ),
+                    date: CynologySources.published(
+                        "2008-01"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Behaviour Research and Therapy",
+                        volume: "46",
+                        issue: "1",
+                        pages: "5-27"
+                    ),
+                    doi: "10.1016/j.brat.2007.10.003",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Reviews evidence that neither the amount of fear reduction during exposure nor the end level of fear predicts outcome; extinction builds secondary inhibitory associations whose retrieval depends on context and time, and the paper lists strategies to strengthen that learning."
+                    ),
+                    tags: facets
+                )
+
+            case .maximizing_exposure_inhibitory_learning:
+                return CynologySources.entry(
+                    title: "Maximizing Exposure Therapy: An Inhibitory Learning Approach",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.brat.2014.04.006"
+                    ),
+                    authors: CynologySources.authors(
+                        "Michelle G. Craske, Michael Treanor, Christopher C. Conway, Tomislav Zbozinek, Bram Vervliet"
+                    ),
+                    date: CynologySources.published(
+                        "2014-07"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Behaviour Research and Therapy",
+                        volume: "58",
+                        pages: "10-23"
+                    ),
+                    doi: "10.1016/j.brat.2014.04.006",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "The reference account of exposure as inhibitory learning: maximise expectancy violation, remove safety signals and behaviours, use deepened extinction, occasional reinforced extinction, variability and multiple contexts, and retrieval cues."
+                    ),
+                    tags: facets
+                )
+
+            case .inhibitory_retrieval_optex_nexus:
+                return CynologySources.entry(
+                    title: "Optimizing Exposure Therapy with an Inhibitory Retrieval Approach and the OptEx Nexus",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.brat.2022.104069"
+                    ),
+                    authors: CynologySources.authors(
+                        "Michelle G. Craske, Michael Treanor, Tomislav D. Zbozinek, Bram Vervliet"
+                    ),
+                    date: CynologySources.published(
+                        "2022-05"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Behaviour Research and Therapy",
+                        volume: "152",
+                        pages: "104069"
+                    ),
+                    doi: "10.1016/j.brat.2022.104069",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    notes: [
+                        .note(
+                            "Update of the 2014 inhibitory learning approach, adding retrieval of the inhibitory memory as a target."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .expectancy_violation_extinction_learning:
+                return CynologySources.entry(
+                    title: "The Role of Expectancy Violation in Extinction Learning: A Two-Day Online Fear Conditioning Study",
+                    location: CynologySources.doi_location(
+                        "10.32872/cpe.9627"
+                    ),
+                    authors: CynologySources.authors(
+                        "Daniel Gromer, Lea K. Hildebrandt, Yannik Stegmann"
+                    ),
+                    date: CynologySources.published(
+                        "2023-06-29"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Clinical Psychology in Europe",
+                        volume: "5",
+                        issue: "2",
+                        pages: "e9627"
+                    ),
+                    doi: "10.32872/cpe.9627",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Online fear conditioning (N = 101) manipulating the size of the expectancy violation during extinction. High violation lowered threat ratings right after extinction; on day 2 the inhibitory association showed in expectancy ratings but not in threat ratings."
+                    ),
+                    notes: [
+                        .note(
+                            "A laboratory study in healthy adults, not a cynophobia or clinical study."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .safety_behaviours_preserve_threat_beliefs:
+                return CynologySources.entry(
+                    title: "Safety Behaviours Preserve Threat Beliefs: Protection from Extinction of Human Fear Conditioning by an Avoidance Response",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.brat.2009.04.013"
+                    ),
+                    authors: CynologySources.authors(
+                        "Peter F. Lovibond, Christopher J. Mitchell, Erin Minard, Alison Brady, Ross G. Menzies"
+                    ),
+                    date: CynologySources.published(
+                        "2009-08"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Behaviour Research and Therapy",
+                        volume: "47",
+                        issue: "8",
+                        pages: "716-720"
+                    ),
+                    doi: "10.1016/j.brat.2009.04.013",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Shows in human fear conditioning that when an avoidance response is available during extinction, the threat expectancy survives: the absent outcome is credited to the avoidance, not to the stimulus being safe."
+                    ),
+                    tags: facets
+                )
+
+            case .avoidance_extinction_response_prevention:
+                return CynologySources.entry(
+                    title: "Extinction of Avoidance Responding through Response Prevention (Flooding)",
+                    location: CynologySources.doi_location(
+                        "10.1037/h0029789"
+                    ),
+                    authors: CynologySources.authors(
+                        "Morrie Baum"
+                    ),
+                    date: CynologySources.published(
+                        "1970"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Psychological Bulletin",
+                        volume: "74",
+                        issue: "4",
+                        pages: "276-284"
+                    ),
+                    doi: "10.1037/h0029789",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Reviews the animal literature on extinguishing avoidance by blocking the avoidance response while the warning stimulus is presented, so the subject is exposed to the stimulus without the shock."
+                    ),
+                    tags: facets
+                )
+
+            case .dopamine_prediction_error_psychotherapy:
+                return CynologySources.entry(
+                    title: "Dopamine: From Prediction Error to Psychotherapy",
+                    location: CynologySources.doi_location(
+                        "10.1038/s41398-020-0814-x"
+                    ),
+                    authors: CynologySources.authors(
+                        "Silvia Papalini, Tom Beckers, Bram Vervliet"
+                    ),
+                    date: CynologySources.published(
+                        "2020-05-25"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Translational Psychiatry",
+                        volume: "10",
+                        issue: "1",
+                        pages: "164"
+                    ),
+                    doi: "10.1038/s41398-020-0814-x",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Narrative review of midbrain and prefrontal dopamine in safety learning and fear extinction, framing psychotherapy as error-based learning and proposing dopamine-targeted adjuncts to exposure."
+                    ),
+                    tags: facets
+                )
+
+            case .expectancy_violation_ptsd_exposure:
+                return CynologySources.entry(
+                    title: "Maximizing Expectancy Violation and Exposure Outcomes in Patients with PTSD",
+                    location: CynologySources.doi_location(
+                        "10.1080/20008066.2024.2447183"
+                    ),
+                    authors: CynologySources.authors(
+                        "Marike J. Kooistra, Maartje Schoorl, Danielle A. C. Oprel, Willem van der Does, Rianne A. de Kleine"
+                    ),
+                    date: CynologySources.published(
+                        "2025-01-07"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "European Journal of Psychotraumatology",
+                        volume: "16",
+                        issue: "1",
+                        pages: "2447183"
+                    ),
+                    doi: "10.1080/20008066.2024.2447183",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Randomised one-session exposure in PTSD (N = 60), expectancy-violation focus versus control. No between-condition differences in fear responses or PTSD symptoms; the expectancy-violation condition showed a larger drop in threat appraisal, which appeared to mediate symptom reduction."
+                    ),
+                    notes: [
+                        .note(
+                            "The primary result is null; cite it as such, not as evidence that expectancy violation improves outcomes."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .prediction_error_exposure_social_anxiety_protocol:
+                return CynologySources.entry(
+                    title: "Does Prediction Error during Exposure Relate to Clinical Outcomes in Cognitive Behavior Therapy for Social Anxiety Disorder? A Study Protocol",
+                    location: CynologySources.doi_location(
+                        "10.3389/fpsyt.2022.1000686"
+                    ),
+                    authors: CynologySources.authors(
+                        "Christopher D. Winkler, Peter Koval, Lisa J. Phillips, Kim L. Felmingham"
+                    ),
+                    date: CynologySources.published(
+                        "2022-11-24"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Psychiatry",
+                        volume: "13",
+                        pages: "1000686"
+                    ),
+                    doi: "10.3389/fpsyt.2022.1000686",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Protocol for an observational study measuring threat prediction and threat outcome of every behavioural experiment by smartphone ecological momentary assessment during 12-session CBT for social anxiety, relating the mismatch to session-by-session symptom change."
+                    ),
+                    notes: [
+                        .note(
+                            "A protocol: no results."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .fear_memory_reconsolidation_amygdala:
+                return CynologySources.entry(
+                    title: "Fear Memories Require Protein Synthesis in the Amygdala for Reconsolidation after Retrieval",
+                    location: CynologySources.doi_location(
+                        "10.1038/35021052"
+                    ),
+                    authors: CynologySources.authors(
+                        "Karim Nader, Glenn E. Schafe, Joseph E. LeDoux"
+                    ),
+                    date: CynologySources.published(
+                        "2000-08-17"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Nature",
+                        volume: "406",
+                        issue: "6797",
+                        pages: "722-726"
+                    ),
+                    doi: "10.1038/35021052",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "In rats, blocking protein synthesis in the amygdala right after a consolidated auditory fear memory is retrieved impairs that memory later: retrieval returns it to a labile state that has to be stored again."
+                    ),
+                    tags: facets
+                )
+
+            case .extinction_reconsolidation_boundaries:
+                return CynologySources.entry(
+                    title: "Extinction-Reconsolidation Boundaries: Key to Persistent Attenuation of Fear Memories",
+                    location: CynologySources.doi_location(
+                        "10.1126/science.1167975"
+                    ),
+                    authors: CynologySources.authors(
+                        "Marie-H. Monfils, Kiriana K. Cowansage, Eric Klann, Joseph E. LeDoux"
+                    ),
+                    date: CynologySources.published(
+                        "2009-05-15"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Science",
+                        volume: "324",
+                        issue: "5929",
+                        pages: "951-955"
+                    ),
+                    doi: "10.1126/science.1167975",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "In rats, standard extinction given within the reconsolidation window after a single retrieval trial attenuates fear with much less renewal, reinstatement and spontaneous recovery than ordinary extinction."
+                    ),
+                    tags: facets
+                )
+
+            case .reconsolidation_update_return_of_fear:
+                return CynologySources.entry(
+                    title: "Preventing the Return of Fear in Humans Using Reconsolidation Update Mechanisms",
+                    location: CynologySources.doi_location(
+                        "10.1038/nature08637"
+                    ),
+                    authors: CynologySources.authors(
+                        "Daniela Schiller, Marie-H. Monfils, Candace M. Raio, David C. Johnson, Joseph E. LeDoux, Elizabeth A. Phelps"
+                    ),
+                    date: CynologySources.published(
+                        "2009-12-09"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Nature",
+                        volume: "463",
+                        issue: "7277",
+                        pages: "49-53"
+                    ),
+                    doi: "10.1038/nature08637",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "The retrieval-extinction procedure in humans: extinction within the reconsolidation window prevented the return of conditioned fear, lasted at least a year, and affected only the reactivated memory."
+                    ),
+                    tags: facets
+                )
+
+            case .prediction_error_reconsolidation_amnesia:
+                return CynologySources.entry(
+                    title: "Prediction Error Governs Pharmacologically Induced Amnesia for Learned Fear",
+                    location: CynologySources.doi_location(
+                        "10.1126/science.1231357"
+                    ),
+                    authors: CynologySources.authors(
+                        "Dieuwke Sevenster, Tom Beckers, Merel Kindt"
+                    ),
+                    date: CynologySources.published(
+                        "2013-02-15"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Science",
+                        volume: "339",
+                        issue: "6121",
+                        pages: "830-833"
+                    ),
+                    doi: "10.1126/science.1231357",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "In humans, a fear memory is destabilised (and open to propranolol-induced disruption) only when the reminder involves a prediction error; whether it does depends on the interaction between original learning and the retrieval session."
+                    ),
+                    tags: facets
+                )
+
+            case .reconsolidation_prediction_error_review:
+                return CynologySources.entry(
+                    title: "The Fate of Memory: Reconsolidation and the Case of Prediction Error",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.neubiorev.2016.06.004"
+                    ),
+                    authors: CynologySources.authors(
+                        "Rodrigo S. Fernández, Mariano M. Boccia, María E. Pedreira"
+                    ),
+                    date: CynologySources.published(
+                        "2016-09"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Neuroscience & Biobehavioral Reviews",
+                        volume: "68",
+                        pages: "423-441"
+                    ),
+                    doi: "10.1016/j.neubiorev.2016.06.004",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Review of prediction error as the condition that decides whether a retrieved memory is merely expressed, destabilised and reconsolidated, or extinguished."
+                    ),
+                    tags: facets
+                )
+
+            case .reconsolidation_neural_to_clinical:
+                return CynologySources.entry(
+                    title: "Tackling Maladaptive Memories through Reconsolidation: From Neural to Clinical Science",
+                    location: CynologySources.doi_location(
+                        "10.1016/j.nlm.2017.03.007"
+                    ),
+                    authors: CynologySources.authors(
+                        "James W.B. Elsey, Merel Kindt"
+                    ),
+                    date: CynologySources.published(
+                        "2017-07"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Neurobiology of Learning and Memory",
+                        volume: "142",
+                        pages: "108-117"
+                    ),
+                    doi: "10.1016/j.nlm.2017.03.007",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Reviews animal and human reconsolidation work and its translation to treatment, stressing that destabilisation depends on learning history, the reactivation procedure and individual differences."
+                    ),
+                    tags: facets
+                )
+
+            case .reconsolidation_boundary_failure:
+                return CynologySources.entry(
+                    title: "In Search for Boundary Conditions of Reconsolidation: A Failure of Fear Memory Interference",
+                    location: CynologySources.doi_location(
+                        "10.3389/fnbeh.2017.00065"
+                    ),
+                    authors: CynologySources.authors(
+                        "Natalie Schroyens, Tom Beckers, Merel Kindt"
+                    ),
+                    date: CynologySources.published(
+                        "2017-04-19"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Frontiers in Behavioral Neuroscience",
+                        volume: "11",
+                        pages: "65"
+                    ),
+                    doi: "10.3389/fnbeh.2017.00065",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "A lab that had shown reconsolidation interference failed to impair fear memory with post-reactivation propranolol or with retrieval-extinction under its usual conditions, in a novel or the original context."
+                    ),
+                    notes: [
+                        .note(
+                            "Evidence that reconsolidation-based effects depend on fragile boundary conditions."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .reconsolidation_arousal_psychotherapy:
+                return CynologySources.entry(
+                    title: "Memory Reconsolidation, Emotional Arousal, and the Process of Change in Psychotherapy: New Insights from Brain Science",
+                    location: CynologySources.doi_location(
+                        "10.1017/S0140525X14000041"
+                    ),
+                    authors: CynologySources.authors(
+                        "Richard D. Lane, Lee Ryan, Lynn Nadel, Leslie Greenberg"
+                    ),
+                    date: CynologySources.published(
+                        "2014-05-15"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Behavioral and Brain Sciences",
+                        volume: "38",
+                        pages: "e1"
+                    ),
+                    doi: "10.1017/S0140525X14000041",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Target article proposing that change across psychotherapies comes from reactivating old emotional memories, incorporating new emotional experience into them through reconsolidation, and practising the new pattern across contexts."
+                    ),
+                    notes: [
+                        .note(
+                            "A theoretical synthesis with open peer commentary, not new data. Published online 2014, volume 38 (2015)."
+                        )
+                    ],
+                    tags: facets
+                )
+
+            case .reconsolidation_understood_misunderstood:
+                return CynologySources.entry(
+                    title: "Memory Reconsolidation Understood and Misunderstood",
+                    location: CynologySources.doi_location(
+                        "10.12744/ijnpt.2015.0002-0046"
+                    ),
+                    authors: CynologySources.authors(
+                        "Bruce Ecker"
+                    ),
+                    date: CynologySources.published(
+                        "2015"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "International Journal of Neuropsychotherapy",
+                        volume: "3",
+                        issue: "1",
+                        pages: "2-46"
+                    ),
+                    doi: "10.12744/ijnpt.2015.0002-0046",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Describes the reactivation, mismatch and juxtaposition sequence used in Coherence Therapy to update emotional schemas through reconsolidation."
+                    ),
+                    notes: [
+                        .note(
+                            "The author developed Coherence Therapy, which the paper argues for; use it as a description of the protocol, not as evidence."
+                        )
+                    ],
+                    tags: facets
+                )
+
             case .contemporary_theories_of_learning:
                 return CynologySources.entry(
                     title: "Contemporary Theories of Learning: Learning Theorists … In Their Own Words",
@@ -1721,10 +2317,16 @@ public extension CynologySources {
 
         private var facets: ReferenceTagSet {
             switch self {
+            case .predictability_surprise_attention_conditioning,
+                 .theory_of_pavlovian_conditioning:
+                return .cynology(
+                    .learning_theory,
+                    .classical_conditioning,
+                    .prediction_error
+                )
+
             case .conditioned_reflexes,
                  .probability_of_shock,
-                 .predictability_surprise_attention_conditioning,
-                 .theory_of_pavlovian_conditioning,
                  .appetitive_aversive_interactions,
                  .pavlovian_conditioning_not_what_you_think,
                  .signal_centered_action_patterns_dogs:
@@ -1793,13 +2395,21 @@ public extension CynologySources {
                     .action_habit_control
                 )
 
+            case .traumatic_avoidance_learning:
+                return .cynology(
+                    .learning_theory,
+                    .punishment,
+                    .extinction,
+                    .prediction_error,
+                    .anxiety
+                )
+
             case .experimental_study_of_punishment,
                  .punishment_intensity,
                  .fixed_ratio_punishment,
                  .punishment_operant_behavior,
                  .punishment_laboratory_to_applied_setting,
                  .status_of_knowledge_using_punishment,
-                 .traumatic_avoidance_learning,
                  .punishment_of_instinctive_behavior,
                  .resistance_to_punishment_and_extinction,
                  .partial_reward_resistance_to_punishment:
@@ -1930,6 +2540,80 @@ public extension CynologySources {
                     .extinction,
                     .context_renewal,
                     .classical_conditioning
+                )
+
+            case .attention_variations_pavlovian_learning,
+                 .neural_substrate_prediction_reward:
+                return .cynology(
+                    .learning_theory,
+                    .classical_conditioning,
+                    .reinforcement,
+                    .prediction_error
+                )
+
+            case .optimizing_inhibitory_learning_exposure,
+                 .maximizing_exposure_inhibitory_learning,
+                 .inhibitory_retrieval_optex_nexus,
+                 .expectancy_violation_extinction_learning,
+                 .expectancy_violation_ptsd_exposure,
+                 .prediction_error_exposure_social_anxiety_protocol:
+                return .cynology(
+                    .learning_theory,
+                    .extinction,
+                    .prediction_error,
+                    .anxiety,
+                    .clinical_behavior,
+                    .behavior_modification
+                )
+
+            case .safety_behaviours_preserve_threat_beliefs:
+                return .cynology(
+                    .learning_theory,
+                    .extinction,
+                    .prediction_error,
+                    .anxiety
+                )
+
+            case .avoidance_extinction_response_prevention:
+                return .cynology(
+                    .learning_theory,
+                    .extinction,
+                    .prediction_error,
+                    .anxiety,
+                    .response_blocking
+                )
+
+            case .dopamine_prediction_error_psychotherapy:
+                return .cynology(
+                    .learning_theory,
+                    .extinction,
+                    .prediction_error,
+                    .physiology,
+                    .clinical_behavior
+                )
+
+            case .fear_memory_reconsolidation_amygdala,
+                 .extinction_reconsolidation_boundaries,
+                 .reconsolidation_update_return_of_fear,
+                 .prediction_error_reconsolidation_amnesia,
+                 .reconsolidation_prediction_error_review,
+                 .reconsolidation_neural_to_clinical,
+                 .reconsolidation_boundary_failure:
+                return .cynology(
+                    .learning_theory,
+                    .classical_conditioning,
+                    .extinction,
+                    .prediction_error,
+                    .anxiety
+                )
+
+            case .reconsolidation_arousal_psychotherapy,
+                 .reconsolidation_understood_misunderstood:
+                return .cynology(
+                    .learning_theory,
+                    .prediction_error,
+                    .affective_state,
+                    .clinical_behavior
                 )
 
             case .learning_and_behavior,

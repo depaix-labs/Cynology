@@ -41,8 +41,9 @@ public extension CynologySources {
             case .lacme_electric_fencing_catalogue:
                 return CynologySources.entry(
                     title: "Electric Fencing Catalogue",
+                    // dead link (404, checked 2026-11-19): http://www.lacme.com/international/catalogues/cat_UK.pdf
                     location: CynologySources.web_location(
-                        "http://www.lacme.com/international/catalogues/cat_UK.pdf"
+                        "https://farm-shop.gr/img/cms/cat_UK.pdf"
                     ),
                     authors: CynologySources.authors(
                         "LACME"
@@ -56,14 +57,6 @@ public extension CynologySources {
                     notes: [
                         ReferenceTextBlock.note(
                             "Product-catalogue source. Use only for livestock-fence output comparison or device-specification context, not as independent evidence for dog-training efficacy or welfare."
-                        )
-                    ],
-                    relations: [
-                        ReferenceRelation.sameWork(
-                            title: "Farm Shop PDF mirror",
-                            location: CynologySources.web_location(
-                                "https://farm-shop.gr/img/cms/cat_UK.pdf"
-                            )
                         )
                     ],
                     tags: facets

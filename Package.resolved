@@ -1,10 +1,10 @@
 {
-  "originHash" : "0b0c424992366d2c6268d175281a9554468cfd8a27234123ddab132d7e65d2ec",
+  "originHash" : "6f3b96d965ed152932612e8e4e9084ed4aec640800344f2deb91ed6030021acf",
   "pins" : [
     {
       "identity" : "primitives",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Primitives.git",
+      "location" : "https://github.com/leviouwendijk/Primitives.git",
       "state" : {
         "branch" : "master",
         "revision" : "eb58bcd1ea305d13ff0c0f6fcd03d869a8612802"

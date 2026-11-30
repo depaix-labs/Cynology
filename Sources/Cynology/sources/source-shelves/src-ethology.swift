@@ -242,8 +242,9 @@ public extension CynologySources {
             case .dogs_origin_behavior_evolution:
                 return CynologySources.entry(
                     title: "Dogs: A Startling New Understanding of Canine Origin, Behavior & Evolution",
+                    // dead link (404, checked 2026-11-19): https://press.uchicago.edu/ucp/books/book/chicago/D/bo3614537.html
                     location: CynologySources.web_location(
-                        "https://press.uchicago.edu/ucp/books/book/chicago/D/bo3614537.html"
+                        "https://openlibrary.org/works/OL17894960W"
                     ),
                     authors: CynologySources.authors(
                         "Raymond Coppinger, Lorna Coppinger"
@@ -259,8 +260,9 @@ public extension CynologySources {
             case .how_dogs_work:
                 return CynologySources.entry(
                     title: "How Dogs Work",
-                    location: CynologySources.web_location(
-                        "https://press.uchicago.edu/ucp/books/book/chicago/H/bo18670670.html"
+                    // dead link (404, checked 2026-11-19): https://press.uchicago.edu/ucp/books/book/chicago/H/bo18670670.html
+                    location: CynologySources.doi_location(
+                        "10.7208/chicago/9780226322704.001.0001"
                     ),
                     authors: CynologySources.authors(
                         "Raymond Coppinger, Mark Feinstein"
@@ -268,6 +270,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2015"
                     ),
+                    doi: "10.7208/chicago/9780226322704.001.0001",
                     kind: .book,
                     channel: .scholarly,
                     tags: facets
@@ -276,8 +279,9 @@ public extension CynologySources {
             case .what_is_a_dog:
                 return CynologySources.entry(
                     title: "What Is a Dog?",
-                    location: CynologySources.web_location(
-                        "https://press.uchicago.edu/ucp/books/book/chicago/W/bo23844820.html"
+                    // dead link (404, checked 2026-11-19): https://press.uchicago.edu/ucp/books/book/chicago/W/bo23844820.html
+                    location: CynologySources.doi_location(
+                        "10.7208/chicago/9780226359007.001.0001"
                     ),
                     authors: CynologySources.authors(
                         "Raymond Coppinger, Lorna Coppinger"
@@ -285,6 +289,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2016"
                     ),
+                    doi: "10.7208/chicago/9780226359007.001.0001",
                     kind: .book,
                     channel: .scholarly,
                     tags: facets
@@ -1178,15 +1183,15 @@ public extension CynologySources {
                 return CynologySources.entry(
                     title: "Puppy Socialisation Programs: Short and Long Term Behavioural Effects",
                     location: CynologySources.doi_location(
-                        "10.1016/S0168-1591(98)00239-5"
+                        "10.1016/S0168-1591(98)00232-9"
                     ),
                     authors: CynologySources.authors(
-                        "Kerstin Seksel, Esther J. Mazurski, Andrew Taylor"
+                        "Kersti Seksel, Evalynn J. Mazurski, Alan Taylor"
                     ),
                     date: CynologySources.published(
                         "1999"
                     ),
-                    doi: "10.1016/S0168-1591(98)00239-5",
+                    doi: "10.1016/S0168-1591(98)00232-9",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: facets
@@ -1306,7 +1311,7 @@ public extension CynologySources {
                         "10.1079/hai.2025.0043"
                     ),
                     authors: CynologySources.authors(
-                        "Lori R. Kogan, Lauren Currin-McCulloch, Wendy Packman, Carla Bussolari"
+                        "Lori R. Kogan, Jennifer Currin-McCulloch, Wendy Packman, Cori Bussolari"
                     ),
                     date: CynologySources.published(
                         "2025-09-25"

@@ -15,6 +15,7 @@ public enum CynologyReferenceTagLabels {
         CynologyTag.automatic_reinforcement.tag.id: "Automatische bekrachtiging",
         CynologyTag.stereotypy.tag.id: "Stereotypie",
         CynologyTag.context_renewal.tag.id: "Vernieuwing",
+        CynologyTag.prediction_error.tag.id: "Voorspellingsfout",
         CynologyTag.engagement.tag.id: "Betrokkenheid",
 
         CynologyTag.affective_state.tag.id: "Affectieve toestand (gemoed)",

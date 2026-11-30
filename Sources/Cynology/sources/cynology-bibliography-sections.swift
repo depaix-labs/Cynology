@@ -20,7 +20,7 @@ public enum CynologyBibliographySections {
             id: "learning_and_conditioning",
             title: "Leren en conditionering",
             eyebrow: "Leerprincipes",
-            caption: "Bronnen over klassieke conditionering, operante conditionering, bekrachtiging, straf, extinctie, responsblokkering, responsinterruptie, gedragsverstoring, automatische bekrachtiging, stereotiep gedrag, keuzeprocessen, gewoontevorming en leerbaarheid.",
+            caption: "Bronnen over klassieke conditionering, operante conditionering, bekrachtiging, straf, extinctie, voorspellingsfouten, responsblokkering, responsinterruptie, gedragsverstoring, automatische bekrachtiging, stereotiep gedrag, keuzeprocessen, gewoontevorming en leerbaarheid.",
             include: .cynology(
                 .learning_theory,
                 .classical_conditioning,
@@ -28,6 +28,7 @@ public enum CynologyBibliographySections {
                 .reinforcement,
                 .punishment,
                 .extinction,
+                .prediction_error,
                 .matching_law,
                 .action_habit_control,
                 .behavioral_persistence,
