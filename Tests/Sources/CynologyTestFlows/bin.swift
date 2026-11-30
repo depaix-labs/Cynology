@@ -34,5 +34,6 @@ enum CynologyTestSuite {
         sourceRegistrySuite
         lineageSuite
         similaritySuite
+        citationsSuite
     }
 }

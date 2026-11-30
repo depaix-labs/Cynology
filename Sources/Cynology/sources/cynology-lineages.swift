@@ -1,8 +1,10 @@
 import References
 
 /// Curated lines of research: how works build on, test or challenge each other.
-/// Links read "<later> <kind> <earlier>". Only links the papers themselves support;
-/// a `note` says where a link needs qualifying.
+/// Links read "<later> <kind> <earlier>"; a `note` says where a link needs qualifying.
+/// Every link is checked against the fetched reference lists (`CynologyCitations`, test
+/// `sources.citations`): a plain link must be a confirmed citation; anything else is declared
+/// `.unverified(reason)` (the data cannot decide) or `.conceptual(reason)` (no citation claimed).
 public enum CynologyLineages {
     public static let all: [ReferenceLineage] = [
         exposure_inhibitory_learning,
@@ -28,16 +30,22 @@ public enum CynologyLineages {
         title: "Van uitdoving naar verwachtingsschending",
         summary: "Van verrassing als leersignaal (Kamin, Rescorla-Wagner) en vermijding die uitdoving blokkeert (Solomon, Baum, Lovibond) naar exposure als inhibitoir leren (Craske) en de toetsing daarvan.",
         links: [
-            .init(CynologySources.Learning.rescorla1972, .builds_on, CynologySources.Learning.kamin1969),
+            .init(CynologySources.Learning.rescorla1972, .builds_on, CynologySources.Learning.kamin1969,
+                  basis: .unverified("Rescorla & Wagner (1972) is een boekhoofdstuk zonder DOI; de referentielijst is niet op te vragen.")),
             .init(CynologySources.Learning.pearce1980, .challenges, CynologySources.Learning.rescorla1972,
-                  note: "Alternatief model: verrassing stuurt de aandacht voor de prikkel, niet de leerwinst."),
+                  note: "Alternatief model: verrassing stuurt de aandacht voor de prikkel, niet de leerwinst.",
+                  basis: .unverified("Rescorla & Wagner (1972) heeft geen DOI, dus de citatie is niet automatisch te controleren.")),
             .init(CynologySources.Learning.baum1970, .reviews, CynologySources.BehaviorReduction.solomon1953),
             .init(CynologySources.Learning.lovibond2009, .builds_on, CynologySources.BehaviorReduction.solomon1953,
-                  note: "Vermijding beschermt de dreigingsverwachting, nu bij mensen."),
-            .init(CynologySources.Learning.craske2008, .builds_on, CynologySources.Learning.rescorla1972),
-            .init(CynologySources.Learning.craske2008, .builds_on, CynologySources.Learning.bouton2004),
+                  note: "Vermijding beschermt de dreigingsverwachting, nu bij mensen.",
+                  basis: .conceptual("Lovibond e.a. citeren Solomon e.a. niet; het verband is hetzelfde mechanisme: vermijding verhindert uitdoving.")),
+            .init(CynologySources.Learning.craske2008, .builds_on, CynologySources.Learning.rescorla1972,
+                  basis: .unverified("Rescorla & Wagner (1972) heeft geen DOI, dus de citatie is niet automatisch te controleren.")),
+            .init(CynologySources.Learning.craske2008, .builds_on, CynologySources.Learning.bouton2004,
+                  basis: .conceptual("Craske e.a. citeren Boutons werk uit 1993 en 2007, niet dit overzicht; het verband is dezelfde theorie over context en uitdoving.")),
             .init(CynologySources.Learning.craske2014, .updates, CynologySources.Learning.craske2008),
-            .init(CynologySources.Learning.craske2014, .builds_on, CynologySources.Learning.lovibond2009),
+            .init(CynologySources.Learning.craske2014, .builds_on, CynologySources.Learning.lovibond2009,
+                  basis: .conceptual("Craske e.a. citeren Lovibond e.a. (2000), niet deze studie uit 2009; het verband is dezelfde bevinding over veiligheidsgedrag.")),
             .init(CynologySources.Learning.craske2022, .updates, CynologySources.Learning.craske2014),
             .init(CynologySources.Learning.gromer2023, .tests, CynologySources.Learning.craske2014,
                   note: "Groter effect direct na uitdoving; de dag erna alleen in verwachtingen."),
@@ -61,7 +69,7 @@ public enum CynologyLineages {
             .init(CynologySources.Learning.ecker2015, .applies, CynologySources.Learning.nader2000,
                   note: "Coherence Therapy, door de grondlegger zelf."),
             .init(CynologySources.Learning.fernandez2016, .reviews, CynologySources.Learning.sevenster2013),
-            .init(CynologySources.Learning.elsey2017, .reviews, CynologySources.Learning.schiller2009),
+            .init(CynologySources.Learning.elsey2017, .reviews, CynologySources.Learning.sevenster2013),
             .init(CynologySources.Learning.schroyens2017, .fails_to_replicate, CynologySources.Learning.sevenster2013,
                   note: "Propranolol na reactivatie verstoorde de angstherinnering niet, in het eigen lab-paradigma."),
             .init(CynologySources.Learning.schroyens2017, .challenges, CynologySources.Learning.schiller2009,
@@ -81,9 +89,12 @@ public enum CynologyLineages {
             .init(CynologySources.Emotion.cook2014, .extends, CynologySources.Emotion.berns2012),
             .init(CynologySources.Emotion.cook2016, .extends, CynologySources.Emotion.cook2014,
                   note: "Lof versus voer; lof soms weggelaten als maat voor de waarde ervan."),
-            .init(CynologySources.Resilience.bentosela2008, .applies, CynologySources.Resilience.amsel1962),
+            .init(CynologySources.Resilience.bentosela2008, .applies, CynologySources.Resilience.amsel1962,
+                  basis: .conceptual("Bentosela e.a. citeren Amsels boek uit 1992, niet het artikel uit 1962; het verband is dezelfde frustratietheorie.")),
             .init(CynologySources.Resilience.bentosela2009, .applies, CynologySources.Resilience.amsel1962,
-                  note: "Successief negatief contrast: van lever naar brokjes."),
+                  note: "Successief negatief contrast: van lever naar brokjes.",
+                  basis: .conceptual("De referentielijst noemt Amsel (1962) niet; het verband is dezelfde frustratietheorie.")),
+            .init(CynologySources.Resilience.bentosela2009, .extends, CynologySources.Resilience.bentosela2008),
             .init(CynologySources.Resilience.jakovcevic2013, .builds_on, CynologySources.Resilience.bentosela2008),
         ]
     )
