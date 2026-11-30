@@ -113,22 +113,29 @@ public extension CynologySources {
             case .amsel1992:
                 return CynologySources.entry(
                     title: "Frustration Theory: An Analysis of Dispositional Learning and Memory",
-                    location: CynologySources.web_location(
-                        "https://books.google.com/books/about/Frustration_Theory.html?id=OD2e3xsDTrsC"
+                    location: CynologySources.doi_location(
+                        "10.1017/CBO9780511665561"
                     ),
                     authors: CynologySources.authors(
                         "Abram Amsel"
                     ),
                     date: CynologySources.published(
-                        "1992"
+                        "1992-07-31"
                     ),
+                    container: ReferenceContainer.book(
+                        title: "Frustration Theory: An Analysis of Dispositional Learning and Memory",
+                        publisher: "Cambridge University Press",
+                        isbn: "9780521247849"
+                    ),
+                    doi: "10.1017/CBO9780511665561",
                     kind: .book,
                     channel: .scholarly,
                     tags: .cynology(
                         .motivation,
                         .frustration_tolerance,
                         .affective_state,
-                        .welfare
+                        .welfare,
+                        .prediction_error
                     )
                 )
 

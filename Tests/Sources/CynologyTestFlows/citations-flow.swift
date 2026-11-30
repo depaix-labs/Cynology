@@ -50,6 +50,23 @@ extension CynologyTestSuite {
             )
         }
 
+        Test("no two sources share a DOI") {
+            var owners: [ReferenceDOI: [String]] = [:]
+
+            for source in CynologySources.all {
+                if let doi = source.data.normalizedDOI {
+                    owners[doi, default: []].append(source.public_name_or_id)
+                }
+            }
+
+            let shared = owners
+                .filter { $0.value.count > 1 }
+                .map { "\($0.key): \($0.value.sorted().joined(separator: ", "))" }
+                .sorted()
+
+            try Expect.equal(shared, [], "citations.duplicate-doi")
+        }
+
         Test("the fetched table only names indexed works") {
             let stale = CynologyCitations.graph.cited.keys
                 .filter { CynologySources.index[$0] == nil }

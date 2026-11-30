@@ -95,6 +95,8 @@ public extension CynologySources {
 
         // MARK: - ContextRenewal
 
+        /// Mark E. Bouton (1993). Context, Time, and Memory Retrieval in the Interference Paradigms of Pavlovian Learning
+        case bouton1993
         /// Mark E. Bouton (2004). Context and Behavioral Processes in Extinction
         case bouton2004
         /// Vincent D. Campese et al. (2021). Conditional Control of Instrumental Avoidance by Context Following Extinction
@@ -116,6 +118,8 @@ public extension CynologySources {
         case gromer2023
         /// Marike J. Kooistra et al. (2025). Maximizing Expectancy Violation and Exposure Outcomes in Patients with PTSD
         case kooistra2025
+        /// Peter F. Lovibond et al. (2000). Protection from Extinction in Human Fear Conditioning
+        case lovibond2000
         /// Peter F. Lovibond et al. (2009). Safety Behaviours Preserve Threat Beliefs: Protection from Extinction of Human Fear Conditioning by an Avoidance Response
         case lovibond2009
         /// Silvia Papalini et al. (2020). Dopamine: From Prediction Error to Psychotherapy
@@ -244,6 +248,38 @@ public extension CynologySources {
                     tags: .cynology(
                         .learning_theory,
                         .matching_law
+                    )
+                )
+
+            case .bouton1993:
+                return CynologySources.entry(
+                    title: "Context, Time, and Memory Retrieval in the Interference Paradigms of Pavlovian Learning",
+                    location: CynologySources.doi_location(
+                        "10.1037/0033-2909.114.1.80"
+                    ),
+                    authors: CynologySources.authors(
+                        "Mark E. Bouton"
+                    ),
+                    date: CynologySources.published(
+                        "1993"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Psychological Bulletin",
+                        volume: "114",
+                        issue: "1",
+                        pages: "80-99"
+                    ),
+                    doi: "10.1037/0033-2909.114.1.80",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "The source of Bouton's retrieval account: extinction does not erase the original learning but adds a second, context-dependent memory, so the first can return (renewal, spontaneous recovery, reinstatement) when context or time changes."
+                    ),
+                    tags: .cynology(
+                        .learning_theory,
+                        .extinction,
+                        .context_renewal,
+                        .classical_conditioning
                     )
                 )
 
@@ -969,6 +1005,38 @@ public extension CynologySources {
                         .prediction_error,
                         .affective_state,
                         .clinical_behavior
+                    )
+                )
+
+            case .lovibond2000:
+                return CynologySources.entry(
+                    title: "Protection from Extinction in Human Fear Conditioning",
+                    location: CynologySources.doi_location(
+                        "10.1016/S0005-7967(99)00121-7"
+                    ),
+                    authors: CynologySources.authors(
+                        "Peter F. Lovibond, Natasha R. Davis, Ailie S. O'Flaherty"
+                    ),
+                    date: CynologySources.published(
+                        "2000-10"
+                    ),
+                    container: ReferenceContainer.journal(
+                        title: "Behaviour Research and Therapy",
+                        volume: "38",
+                        issue: "10",
+                        pages: "967-983"
+                    ),
+                    doi: "10.1016/S0005-7967(99)00121-7",
+                    kind: .article,
+                    channel: .peer_reviewed,
+                    abstract: .summary(
+                        "Shows protection from extinction in human fear conditioning: a stimulus extinguished together with a safety signal keeps its threat value, because the missing outcome is credited to the safety signal."
+                    ),
+                    tags: .cynology(
+                        .learning_theory,
+                        .extinction,
+                        .prediction_error,
+                        .anxiety
                     )
                 )
 
