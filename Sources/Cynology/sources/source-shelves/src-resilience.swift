@@ -322,6 +322,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2009"
                     ),
+                    doi: "10.1016/j.jveb.2009.03.003",
                     kind: .webpage,
                     channel: .professional,
                     tags: .cynology(

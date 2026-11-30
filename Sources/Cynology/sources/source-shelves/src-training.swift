@@ -481,6 +481,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2000"
                     ),
+                    doi: "10.1002/9780470376874",
                     kind: .book,
                     channel: .scholarly,
                     tags: .cynology(
@@ -502,6 +503,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2001"
                     ),
+                    doi: "10.1002/9780470376997",
                     kind: .book,
                     channel: .scholarly,
                     tags: .cynology(
@@ -523,6 +525,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2005"
                     ),
+                    doi: "10.1002/9780470344514",
                     kind: .book,
                     channel: .scholarly,
                     tags: .cynology(

@@ -1752,6 +1752,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2008"
                     ),
+                    doi: "10.7312/wang13528",
                     kind: .book,
                     channel: .textbook,
                     tags: .cynology(

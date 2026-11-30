@@ -841,6 +841,7 @@ public extension CynologySources {
                         "Knud Illeris (ed.)"
                     ),
                     date: CynologySources.published("2018"),
+                    doi: "10.4324/9781315147277",
                     kind: .book,
                     channel: .textbook,
                     tags: .cynology(

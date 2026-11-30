@@ -846,6 +846,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "1998"
                     ),
+                    doi: "10.1093/oso/9780195096736.001.0001",
                     kind: .book,
                     channel: .scholarly,
                     tags: .cynology(
@@ -889,6 +890,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2010"
                     ),
+                    doi: "10.31887/dcns.2010.12.4/jpanksepp",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: .cynology(

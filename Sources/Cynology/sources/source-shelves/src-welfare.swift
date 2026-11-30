@@ -438,6 +438,7 @@ public extension CynologySources {
                         volume: "6",
                         pages: "187-205"
                     ),
+                    doi: "10.1017/s0962728600019795",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: .cynology(

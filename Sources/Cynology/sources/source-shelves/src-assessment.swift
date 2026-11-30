@@ -396,6 +396,7 @@ public extension CynologySources {
                     date: CynologySources.published(
                         "2011"
                     ),
+                    doi: "10.46867/ijcp.2011.24.02.03",
                     kind: .article,
                     channel: .peer_reviewed,
                     tags: .cynology(
