@@ -1,11 +1,20 @@
 import References
 
 public protocol CynologySourceProviding: ReferenceProviding {
-    static var namespace: String { get }
+    /// The shelf this source is filed on.
+    static var shelf: CynologyShelf { get }
+
+    /// The entry as written. `data` serves it from `CynologySources.index`.
+    var entry: ReferenceData { get }
 }
 
 public extension CynologySourceProviding {
+    /// `cynology.<case>`: independent of the shelf, so refiling keeps anchors and citation keys.
     var public_name_or_id: String {
-        "\(Self.namespace).\(rawValue)"
+        "cynology.\(rawValue)"
+    }
+
+    var data: ReferenceData {
+        CynologySources.index[public_name_or_id] ?? entry
     }
 }

@@ -2,14 +2,14 @@ import Primitives
 import References
 
 public enum CynologySources {
-    public static var all: [any CynologySourceProviding] {
-        boxed(LearningTheory.self)
-            + boxed(AppliedTraining.self)
-            + boxed(Ethology.self)
-            + boxed(Physiology.self)
-            + boxed(Ethics.self)
-            + boxed(Technical.self)
-    }
+    /// Every source, shelf by shelf.
+    public static let all: [any CynologySourceProviding] = CynologyShelf.allCases.flatMap(\.sources)
+
+    /// Each entry built once, by id.
+    public static let index: [String: ReferenceData] = Dictionary(
+        all.map { ($0.public_name_or_id, $0.entry) },
+        uniquingKeysWith: { first, _ in first }
+    )
 
     public static var collection: ReferenceCollection {
         ReferenceCollection(
