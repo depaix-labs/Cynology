@@ -85,3 +85,36 @@ extension CynologyTestSuite {
             .filter { $0 >= "a" && $0 <= "z" }
     }
 }
+
+extension CynologyTestSuite {
+    static let lineageSuite = TestSuite(
+        "sources.lineages",
+        title: "Lineages lay out as timelines over registered sources",
+        tags: [
+            "cynology",
+            "lineages",
+        ]
+    ) {
+        Test("every lineage orders, lays out and links only indexed works") {
+            for lineage in CynologyLineages.all {
+                let layout = try lineage.layout()
+
+                try Expect.equal(layout.rows.count, lineage.references.count, "lineage.\(lineage.id).rows")
+                try Expect.equal(layout.routes.count, lineage.links.count, "lineage.\(lineage.id).routes")
+
+                for reference in lineage.references {
+                    try Expect.true(
+                        CynologySources.index[reference.public_name_or_id] != nil,
+                        "lineage.\(lineage.id).\(reference.rawValue).indexed"
+                    )
+                }
+            }
+        }
+
+        Test("every link kind has a Dutch label") {
+            for kind in ReferenceLinkKind.allCases {
+                try Expect.true(CynologyLineages.dutchLinkLabels[kind] != nil, "lineage.label.\(kind.rawValue)")
+            }
+        }
+    }
+}

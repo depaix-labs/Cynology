@@ -32,5 +32,6 @@ enum CynologyTestSuite {
         title: "Cynology tests"
     ) {
         sourceRegistrySuite
+        lineageSuite
     }
 }

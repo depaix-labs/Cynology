@@ -12,11 +12,18 @@ let package = Package(
             name: "t_cynology",
             targets: ["CynologyTestFlows"]
         ),
+        .executable(
+            name: "cynology_lineage_preview",
+            targets: ["CynologyLineagePreview"]
+        ),
     ],
     dependencies: [
         .package(path: ".."),
         .package(url: "https://github.com/swift-lco/References.git", branch: "master"),
         .package(url: "https://github.com/swift-tooling/Testing.git", branch: "master"),
+        .package(url: "https://github.com/swift-webc/Components.git", branch: "master"),
+        .package(url: "https://github.com/swift-webc/Constructors.git", branch: "master"),
+        .package(url: "https://github.com/swift-lco/Writers.git", branch: "master"),
     ],
     targets: [
         .executableTarget(
@@ -25,6 +32,16 @@ let package = Package(
                 .product(name: "Cynology", package: "Cynology"),
                 .product(name: "References", package: "References"),
                 .product(name: "Testing", package: "Testing"),
+            ]
+        ),
+        .executableTarget(
+            name: "CynologyLineagePreview",
+            dependencies: [
+                .product(name: "Cynology", package: "Cynology"),
+                .product(name: "References", package: "References"),
+                .product(name: "WebComponents", package: "Components"),
+                .product(name: "Constructors", package: "Constructors"),
+                .product(name: "Writers", package: "Writers"),
             ]
         ),
     ],
